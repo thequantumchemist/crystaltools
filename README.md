@@ -1,8 +1,8 @@
-# crystaltools
+# Tools
 
 ![Distributed harmonic frequencies and IR spectra of crystals](https://raw.githubusercontent.com/thequantumchemist/crystaltools/main/assets/crystaltools_banner.png)
 
-crystaltools is a collection of scripts that computes harmonic vibrational frequencies, Born effective charges and IR spectra
+This is a collection of scripts that computes harmonic vibrational frequencies, Born effective charges and IR spectra
 of crystals with CRYSTAL23 and phonopy. Every displaced structure is an independent CRYSTAL
 single point, so the calculation runs as a job array on a queueing system: tasks are short,
 run in parallel, and an interrupted task is simply repeated. The force constants are passed to
@@ -10,10 +10,10 @@ phonopy for the symmetry analysis, the IR intensities come from Berry-phase pola
 vibrational free energies are available from the same data.
 
 CRYSTAL23 has its own, well-tested frequency module (`FREQCALC`), which we use as the
-reference. crystaltools complements it for large, low-symmetry or spin-polarized cells, where
+reference. The tools here complements it for large, low-symmetry or spin-polarized cells, where
 splitting the work into many independent jobs is more practical than one long run.
 
-crystaltools is an independent project. It is not part of CRYSTAL and is not developed or
+This is is an independent project. It is not part of CRYSTAL and is not developed or
 endorsed by the CRYSTAL developers; it only prepares CRYSTAL inputs and reads CRYSTAL outputs.
 
 ## Authors
